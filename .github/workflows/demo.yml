@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: PavKar290/demo-action@<40-символьный-SHA>
+      - uses: PavKar290/demo-action@d6100957bbc49ee93e1b50b2fb649a49e87dc222
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
